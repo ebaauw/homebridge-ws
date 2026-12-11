@@ -20,7 +20,7 @@
     "node": "^26||^24||^22"
   },
   "dependencies": {
-    "homebridge-lib": "~9.0.1"
+    "homebridge-lib": "~9.0.2"
   },
   "scripts": {
     "prepare": "standard",
